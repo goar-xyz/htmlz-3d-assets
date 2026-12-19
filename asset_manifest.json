@@ -1,0 +1,651 @@
+{
+  "schema": "htmlz-3d-asset-library/v1",
+  "generatedAt": "2026-12-09T17:23:48.480Z",
+  "note": "Modular individual 3D GLB assets and IBL skyboxes organized by role so agents never pull entire pre-built games.",
+  "counts": {
+    "characters": 20,
+    "vehicles": 11,
+    "weapons": 9,
+    "environments": 13,
+    "props": 9,
+    "creatures": 2,
+    "skyboxes": 5
+  },
+  "categories": {
+    "characters": [
+      {
+        "key": "soldier",
+        "name": "Armored Tactical Soldier (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.82,
+        "sourceRepo": "mrdoob/three.js",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/mrdoob/three.js@r186/examples/models/gltf/Soldier.glb"
+      },
+      {
+        "key": "swat",
+        "name": "SWAT Riot Officer (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.82,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_men/Swat.glb"
+      },
+      {
+        "key": "femaleSoldier",
+        "name": "Female Tactical Soldier (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.75,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_women/Soldier.glb"
+      },
+      {
+        "key": "punkMan",
+        "name": "Street Fighter / Punk Male (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.82,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_men/Punk.glb"
+      },
+      {
+        "key": "punkWoman",
+        "name": "Street Fighter / Punk Female (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.75,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_women/Punk.glb"
+      },
+      {
+        "key": "casualMan",
+        "name": "Urban Civilian Male (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.8,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_men/Casual.glb"
+      },
+      {
+        "key": "casualMan2",
+        "name": "Athletic Male Fighter / Civilian (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.8,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_men/Casual2.glb"
+      },
+      {
+        "key": "casualWoman",
+        "name": "Urban Civilian Female (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.74,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_women/Casual.glb"
+      },
+      {
+        "key": "suitMan",
+        "name": "Executive / Mobster Suit Male (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.82,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_men/Suit.glb"
+      },
+      {
+        "key": "workerMan",
+        "name": "Construction / Riot Worker Male (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.82,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_men/Worker.glb"
+      },
+      {
+        "key": "cesiumMan",
+        "name": "Animated Male Human (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.8,
+        "sourceRepo": "KhronosGroup/glTF-Sample-Assets",
+        "license": "CC0/Apache-2.0",
+        "url": "https://cdn.jsdelivr.net/gh/KhronosGroup/glTF-Sample-Assets@main/Models/CesiumMan/glTF-Binary/CesiumMan.glb"
+      },
+      {
+        "key": "hvGirl",
+        "name": "Animated Heroine Character (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.74,
+        "sourceRepo": "BabylonJS/Assets",
+        "license": "CC0/Apache-2.0",
+        "url": "https://cdn.jsdelivr.net/gh/BabylonJS/Assets@master/meshes/HVGirl.glb"
+      },
+      {
+        "key": "knight",
+        "name": "Medieval Armored Knight (Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.85,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/knight.glb"
+      },
+      {
+        "key": "bryce",
+        "name": "Realistic Male Civilian Bryce (Mixamo Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.8,
+        "sourceRepo": "StarKnightt/ocean-drive",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/ocean-drive@main/public/models/people/bryce-512.glb"
+      },
+      {
+        "key": "elizabeth",
+        "name": "Realistic Female Civilian Elizabeth (Mixamo Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.72,
+        "sourceRepo": "StarKnightt/ocean-drive",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/ocean-drive@main/public/models/people/elizabeth-512.glb"
+      },
+      {
+        "key": "lewis",
+        "name": "Realistic Male Civilian Lewis (Mixamo Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.8,
+        "sourceRepo": "StarKnightt/ocean-drive",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/ocean-drive@main/public/models/people/lewis-512.glb"
+      },
+      {
+        "key": "megan",
+        "name": "Realistic Female Civilian Megan (Mixamo Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.72,
+        "sourceRepo": "StarKnightt/ocean-drive",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/ocean-drive@main/public/models/people/megan-512.glb"
+      },
+      {
+        "key": "sophie",
+        "name": "Realistic Female Civilian Sophie (Mixamo Rigged GLB)",
+        "category": "character",
+        "targetHeightM": 1.72,
+        "sourceRepo": "StarKnightt/ocean-drive",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/ocean-drive@main/public/models/people/sophie-512.glb"
+      },
+      {
+        "key": "botMask",
+        "name": "Tactical Masked Fighter / Bot (Animated GLB)",
+        "category": "character",
+        "targetHeightM": 1.82,
+        "sourceRepo": "StarKnightt/counter-strike-in-browser",
+        "license": "Repo (No SPDX)",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/counter-strike-in-browser@main/public/models/bot_mask.glb"
+      },
+      {
+        "key": "botWrap",
+        "name": "Tactical Desert Operative / Bot (Animated GLB)",
+        "category": "character",
+        "targetHeightM": 1.82,
+        "sourceRepo": "StarKnightt/counter-strike-in-browser",
+        "license": "Repo (No SPDX)",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/counter-strike-in-browser@main/public/models/bot_wrap.glb"
+      }
+    ],
+    "vehicles": [
+      {
+        "key": "ferrari",
+        "name": "Ferrari Sports Car (Draco GLB)",
+        "category": "vehicle",
+        "targetHeightM": 1.35,
+        "sourceRepo": "mrdoob/three.js",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/mrdoob/three.js@r186/examples/models/gltf/ferrari.glb"
+      },
+      {
+        "key": "car",
+        "name": "Concept Sports Car (Draco GLB)",
+        "category": "vehicle",
+        "targetHeightM": 1.45,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/car-concept.glb"
+      },
+      {
+        "key": "convertible",
+        "name": "Ocean Drive Convertible Sports Car (GLB)",
+        "category": "vehicle",
+        "targetHeightM": 1.35,
+        "sourceRepo": "StarKnightt/ocean-drive",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/ocean-drive@main/public/models/convertible.glb"
+      },
+      {
+        "key": "parkedCar",
+        "name": "Urban Sedan Parked Car (GLB)",
+        "category": "vehicle",
+        "targetHeightM": 1.45,
+        "sourceRepo": "StarKnightt/ocean-drive",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/ocean-drive@main/public/models/parked.glb"
+      },
+      {
+        "key": "truck",
+        "name": "Cesium Milk Truck (GLB)",
+        "category": "vehicle",
+        "targetHeightM": 2.6,
+        "sourceRepo": "KhronosGroup/glTF-Sample-Assets",
+        "license": "CC0/Apache-2.0",
+        "url": "https://cdn.jsdelivr.net/gh/KhronosGroup/glTF-Sample-Assets@main/Models/CesiumMilkTruck/glTF-Binary/CesiumMilkTruck.glb"
+      },
+      {
+        "key": "tank",
+        "name": "Armored Battle Tank (GLB)",
+        "category": "vehicle",
+        "targetHeightM": 2.8,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/tank_pack/Tank.glb"
+      },
+      {
+        "key": "jet",
+        "name": "Jet Fighter Aircraft (GLB)",
+        "category": "vehicle",
+        "targetHeightM": 3.5,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/jet-fighter.glb"
+      },
+      {
+        "key": "plane",
+        "name": "Aerobatic Aircraft (GLB)",
+        "category": "vehicle",
+        "targetHeightM": 3.2,
+        "sourceRepo": "BabylonJS/Assets",
+        "license": "CC0/Apache-2.0",
+        "url": "https://cdn.jsdelivr.net/gh/BabylonJS/Assets@master/meshes/aerobatic_plane.glb"
+      },
+      {
+        "key": "frigate",
+        "name": "Stealth Naval Frigate (GLB)",
+        "category": "vehicle",
+        "targetHeightM": 14,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/stealth-frigate.glb"
+      },
+      {
+        "key": "drone",
+        "name": "Quadcopter Drone (GLB)",
+        "category": "vehicle",
+        "targetHeightM": 0.9,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/drone.glb"
+      },
+      {
+        "key": "rover",
+        "name": "Mars Curiosity Rover (GLB)",
+        "category": "vehicle",
+        "targetHeightM": 2.2,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/curiosity-rover.glb"
+      }
+    ],
+    "weapons": [
+      {
+        "key": "rifle",
+        "name": "Tactical Assault Rifle AR-1 (GLB)",
+        "category": "weapon",
+        "targetHeightM": 0.35,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_sci_fi_guns_pack/AR_1.glb"
+      },
+      {
+        "key": "smg",
+        "name": "Submachine Gun SMG-1 (GLB)",
+        "category": "weapon",
+        "targetHeightM": 0.3,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/modular_sci_fi_guns_pack/SMG_1.glb"
+      },
+      {
+        "key": "shotgun",
+        "name": "Combat Shotgun (GLB)",
+        "category": "weapon",
+        "targetHeightM": 0.3,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/survival_pack/Shotgun_1.glb"
+      },
+      {
+        "key": "pistol",
+        "name": "Tactical Pistol (GLB)",
+        "category": "weapon",
+        "targetHeightM": 0.22,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/survival_pack/Pistol_1.glb"
+      },
+      {
+        "key": "axe",
+        "name": "Fire / Survival Axe (GLB)",
+        "category": "weapon",
+        "targetHeightM": 0.85,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/survival_pack/Axe.glb"
+      },
+      {
+        "key": "katana",
+        "name": "Katana Blade (GLB)",
+        "category": "weapon",
+        "targetHeightM": 1,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/single_knight_pack/Katana.glb"
+      },
+      {
+        "key": "ak47",
+        "name": "AK-47 Assault Rifle + Rigged Arms (GLB)",
+        "category": "weapon",
+        "targetHeightM": 0.4,
+        "sourceRepo": "StarKnightt/counter-strike-in-browser",
+        "license": "Repo (No SPDX)",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/counter-strike-in-browser@main/public/models/ak47.glb"
+      },
+      {
+        "key": "awp",
+        "name": "AWP Sniper Rifle + Rigged Arms (GLB)",
+        "category": "weapon",
+        "targetHeightM": 0.45,
+        "sourceRepo": "StarKnightt/counter-strike-in-browser",
+        "license": "Repo (No SPDX)",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/counter-strike-in-browser@main/public/models/awp.glb"
+      },
+      {
+        "key": "knife",
+        "name": "Tactical Combat Knife + Rigged Arms (GLB)",
+        "category": "weapon",
+        "targetHeightM": 0.3,
+        "sourceRepo": "StarKnightt/counter-strike-in-browser",
+        "license": "Repo (No SPDX)",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/counter-strike-in-browser@main/public/models/knife.glb"
+      }
+    ],
+    "environments": [
+      {
+        "key": "fpsMap",
+        "name": "3D Tactical Arena Map (Draco GLB)",
+        "category": "env",
+        "targetHeightM": 12,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/fps-map.glb"
+      },
+      {
+        "key": "dust2Map",
+        "name": "CS Dust2 Tactical A-Site Arena (GLB)",
+        "category": "env",
+        "targetHeightM": 14,
+        "sourceRepo": "StarKnightt/counter-strike-in-browser",
+        "license": "Repo (No SPDX)",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/counter-strike-in-browser@main/public/models/dust2_a.webp.glb"
+      },
+      {
+        "key": "bldgLarge1",
+        "name": "Multi-Story City Building 1 (GLB)",
+        "category": "env",
+        "targetHeightM": 14,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/buildings_pack_2/Building1_Large.glb"
+      },
+      {
+        "key": "bldgLarge2",
+        "name": "Multi-Story City Building 2 (GLB)",
+        "category": "env",
+        "targetHeightM": 14,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/buildings_pack_2/Building2_Large.glb"
+      },
+      {
+        "key": "bldgBig3",
+        "name": "City Tower Block (GLB)",
+        "category": "env",
+        "targetHeightM": 16,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/buildings_pack_2/Building3_Big.glb"
+      },
+      {
+        "key": "street4Way",
+        "name": "4-Way City Intersection (GLB)",
+        "category": "env",
+        "targetHeightM": 0.4,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/street_pack/Street_4Way.glb"
+      },
+      {
+        "key": "streetStraight",
+        "name": "City Road Straight (GLB)",
+        "category": "env",
+        "targetHeightM": 0.4,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/street_pack/Street_Straight.glb"
+      },
+      {
+        "key": "pavilion",
+        "name": "Concrete Pavilion Structure (Draco GLB)",
+        "category": "env",
+        "targetHeightM": 6.5,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/concrete-pavilion.glb"
+      },
+      {
+        "key": "house",
+        "name": "Urban House (GLB)",
+        "category": "env",
+        "targetHeightM": 6,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/house.glb"
+      },
+      {
+        "key": "tree",
+        "name": "3D Street Tree (GLB)",
+        "category": "env",
+        "targetHeightM": 5.5,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/low-poly-tree.glb"
+      },
+      {
+        "key": "island",
+        "name": "Tropical Island World (GLB)",
+        "category": "env",
+        "targetHeightM": 18,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/tropical-island.glb"
+      },
+      {
+        "key": "cave",
+        "name": "Cave Environment (GLB)",
+        "category": "env",
+        "targetHeightM": 10,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/cave.glb"
+      },
+      {
+        "key": "sandTerrain",
+        "name": "Dry Sand Desert Terrain (GLB)",
+        "category": "env",
+        "targetHeightM": 12,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/dry-sand-terrain.glb"
+      }
+    ],
+    "props": [
+      {
+        "key": "c4",
+        "name": "C4 Explosive Pack (GLB)",
+        "category": "prop",
+        "targetHeightM": 0.28,
+        "sourceRepo": "StarKnightt/counter-strike-in-browser",
+        "license": "Repo (No SPDX)",
+        "url": "https://cdn.jsdelivr.net/gh/StarKnightt/counter-strike-in-browser@main/public/models/c4.glb"
+      },
+      {
+        "key": "medkit",
+        "name": "First Aid Medkit (GLB)",
+        "category": "prop",
+        "targetHeightM": 0.35,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/survival_pack/FirstAidKit.glb"
+      },
+      {
+        "key": "propane",
+        "name": "Explosive Propane Tank (GLB)",
+        "category": "prop",
+        "targetHeightM": 0.75,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/survival_pack/PropaneTank.glb"
+      },
+      {
+        "key": "gasCan",
+        "name": "Fuel Gas Can (GLB)",
+        "category": "prop",
+        "targetHeightM": 0.45,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/survival_pack/GasCan.glb"
+      },
+      {
+        "key": "trashcan",
+        "name": "Street Trashcan (GLB)",
+        "category": "prop",
+        "targetHeightM": 0.9,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/survival_pack/Trashcan.glb"
+      },
+      {
+        "key": "streetlight",
+        "name": "Double Streetlight Pole (GLB)",
+        "category": "prop",
+        "targetHeightM": 5.5,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/street_pack/Streetlight_Double.glb"
+      },
+      {
+        "key": "trafficLight",
+        "name": "Traffic Signal (GLB)",
+        "category": "prop",
+        "targetHeightM": 5,
+        "sourceRepo": "trebeljahr/quaternius-showcase",
+        "license": "CC0",
+        "url": "https://cdn.jsdelivr.net/gh/trebeljahr/quaternius-showcase@main/public/glb/street_pack/TrafficLight.glb"
+      },
+      {
+        "key": "bench",
+        "name": "Wooden Street Bench (GLB)",
+        "category": "prop",
+        "targetHeightM": 0.9,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/bench_wooden_01.glb"
+      },
+      {
+        "key": "statue",
+        "name": "Classical Statue (GLB)",
+        "category": "prop",
+        "targetHeightM": 3.5,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/statue.glb"
+      }
+    ],
+    "creatures": [
+      {
+        "key": "dragon",
+        "name": "Dragon Boss (GLB)",
+        "category": "creature",
+        "targetHeightM": 4.5,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/models/stanford-dragon.glb"
+      },
+      {
+        "key": "fox",
+        "name": "Animated Wildlife Fox (GLB)",
+        "category": "creature",
+        "targetHeightM": 0.85,
+        "sourceRepo": "KhronosGroup/glTF-Sample-Assets",
+        "license": "CC0/Apache-2.0",
+        "url": "https://cdn.jsdelivr.net/gh/KhronosGroup/glTF-Sample-Assets@main/Models/Fox/glTF-Binary/Fox.glb"
+      }
+    ],
+    "skyboxes": [
+      {
+        "key": "helipad",
+        "name": "Helipad Outdoor Skybox Env-Atlas",
+        "category": "skybox",
+        "targetHeightM": null,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/cubemaps/helipad-env-atlas.png"
+      },
+      {
+        "key": "morning",
+        "name": "Morning Golden Skybox Env-Atlas",
+        "category": "skybox",
+        "targetHeightM": null,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/cubemaps/morning-env-atlas.png"
+      },
+      {
+        "key": "mountain",
+        "name": "Table Mountain Skybox Env-Atlas",
+        "category": "skybox",
+        "targetHeightM": null,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/cubemaps/table-mountain-env-atlas.png"
+      },
+      {
+        "key": "showroom",
+        "name": "Car Showroom Studio Env-Atlas",
+        "category": "skybox",
+        "targetHeightM": null,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/cubemaps/car-showroom-env-atlas.png"
+      },
+      {
+        "key": "studio",
+        "name": "Dark Arena Studio Env-Atlas",
+        "category": "skybox",
+        "targetHeightM": null,
+        "sourceRepo": "playcanvas/engine",
+        "license": "MIT",
+        "url": "https://cdn.jsdelivr.net/gh/playcanvas/engine@main/examples/assets/cubemaps/studio-env-atlas.png"
+      }
+    ]
+  }
+}
