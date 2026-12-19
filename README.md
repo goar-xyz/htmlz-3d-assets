@@ -1,16 +1,20 @@
 # HTMLZ 3D Asset Library
 
-Standalone **PlayCanvas v2+ ESM** asset library (1,920 verified assets across 58 games, 732 MB total), mirrored for zero-CORS browser loading via jsDelivr:
+Organized, debranded library of modular Three.js / PlayCanvas 3D game assets, shared helpers, and architecture breakdowns synced from the Google Drive `HTMLZ 3D Asset Library`.
 
-```text
-https://cdn.jsdelivr.net/gh/goar-xyz/htmlz-3d-assets@main/component_graph.json
-```
+## Repository Structure
 
-## Categories
-- `01_Characters/` — Rigged `.glb` characters & animations
-- `02_Vehicles/` — `.glb` cars, trains, boats, aircraft
-- `03_Weapons/` — `.glb` firearms, melee, projectiles
-- `04_Environments_Buildings/` — `.glb` architecture, terrain, level geometry
-- `05_Props_Creatures/` — `.glb` props, crates, foliage, creatures
-- `06_Textures_Skyboxes/` — `.png` PBR textures & skyboxes
-- `07_Systems/` — PlayCanvas v2+ ESM `.js` gameplay, physics, audio & camera modules
+| Path | Contents | Indexed Count |
+| --- | --- | ---: |
+| `00_Core/core_utils.js` | Shared ES-module math & geometry utilities | 1 |
+| `00_Game_Breakdowns/INDEX.md` | Full per-game architecture & asset breakdown index | 58 games |
+| `01_Characters/` | Modular debranded assets | 66 |
+| `02_Vehicles/` | Modular debranded assets | 59 |
+| `03_Weapons/` | Modular debranded assets | 21 |
+| `04_Environments_Buildings/` | Modular debranded assets | 229 |
+| `05_Props_Creatures/` | Modular debranded assets | 553 |
+| `06_Textures_Skyboxes/` | Modular debranded assets | 601 |
+| `07_Systems/` | Modular debranded assets | 394 |
+| `catalog/HTMLZ_Asset_Catalog.csv` | Exported spreadsheet catalog | — |
+| `asset_manifest.json` | Manifest summary (`characters`, `vehicles`, `weapons`, `environments`, `props`, `creatures`, `skyboxes`) | 69 |
+| `component_graph.json` | Full dependency & branch graph | 1923 nodes |

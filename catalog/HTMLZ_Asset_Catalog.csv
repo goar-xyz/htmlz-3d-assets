@@ -1,0 +1,70 @@
+Category,Key,Asset Name,Target Height (m),Source Repo,License,CDN URL
+characters,soldier,Armored Tactical Soldier (Rigged GLB),1.82,mrdoob/three.js,MIT,Open GLB
+characters,swat,SWAT Riot Officer (Rigged GLB),1.82,trebeljahr/quaternius-showcase,CC0,Open GLB
+characters,femaleSoldier,Female Tactical Soldier (Rigged GLB),1.75,trebeljahr/quaternius-showcase,CC0,Open GLB
+characters,punkMan,Street Fighter / Punk Male (Rigged GLB),1.82,trebeljahr/quaternius-showcase,CC0,Open GLB
+characters,punkWoman,Street Fighter / Punk Female (Rigged GLB),1.75,trebeljahr/quaternius-showcase,CC0,Open GLB
+characters,casualMan,Urban Civilian Male (Rigged GLB),1.80,trebeljahr/quaternius-showcase,CC0,Open GLB
+characters,casualMan2,Athletic Male Fighter / Civilian (Rigged GLB),1.80,trebeljahr/quaternius-showcase,CC0,Open GLB
+characters,casualWoman,Urban Civilian Female (Rigged GLB),1.74,trebeljahr/quaternius-showcase,CC0,Open GLB
+characters,suitMan,Executive / Mobster Suit Male (Rigged GLB),1.82,trebeljahr/quaternius-showcase,CC0,Open GLB
+characters,workerMan,Construction / Riot Worker Male (Rigged GLB),1.82,trebeljahr/quaternius-showcase,CC0,Open GLB
+characters,cesiumMan,Animated Male Human (Rigged GLB),1.80,KhronosGroup/glTF-Sample-Assets,CC0/Apache-2.0,Open GLB
+characters,hvGirl,Animated Heroine Character (Rigged GLB),1.74,BabylonJS/Assets,CC0/Apache-2.0,Open GLB
+characters,knight,Medieval Armored Knight (Rigged GLB),1.85,playcanvas/engine,MIT,Open GLB
+characters,bryce,Realistic Male Civilian Bryce (Mixamo Rigged GLB),1.80,StarKnightt/ocean-drive,MIT,Open GLB
+characters,elizabeth,Realistic Female Civilian Elizabeth (Mixamo Rigged GLB),1.72,StarKnightt/ocean-drive,MIT,Open GLB
+characters,lewis,Realistic Male Civilian Lewis (Mixamo Rigged GLB),1.80,StarKnightt/ocean-drive,MIT,Open GLB
+characters,megan,Realistic Female Civilian Megan (Mixamo Rigged GLB),1.72,StarKnightt/ocean-drive,MIT,Open GLB
+characters,sophie,Realistic Female Civilian Sophie (Mixamo Rigged GLB),1.72,StarKnightt/ocean-drive,MIT,Open GLB
+characters,botMask,Tactical Masked Fighter / Bot (Animated GLB),1.82,StarKnightt/counter-strike-in-browser,Repo (No SPDX),Open GLB
+characters,botWrap,Tactical Desert Operative / Bot (Animated GLB),1.82,StarKnightt/counter-strike-in-browser,Repo (No SPDX),Open GLB
+vehicles,ferrari,Ferrari Sports Car (Draco GLB),1.35,mrdoob/three.js,MIT,Open GLB
+vehicles,car,Concept Sports Car (Draco GLB),1.45,playcanvas/engine,MIT,Open GLB
+vehicles,convertible,Ocean Drive Convertible Sports Car (GLB),1.35,StarKnightt/ocean-drive,MIT,Open GLB
+vehicles,parkedCar,Urban Sedan Parked Car (GLB),1.45,StarKnightt/ocean-drive,MIT,Open GLB
+vehicles,truck,Cesium Milk Truck (GLB),2.60,KhronosGroup/glTF-Sample-Assets,CC0/Apache-2.0,Open GLB
+vehicles,tank,Armored Battle Tank (GLB),2.80,trebeljahr/quaternius-showcase,CC0,Open GLB
+vehicles,jet,Jet Fighter Aircraft (GLB),3.50,playcanvas/engine,MIT,Open GLB
+vehicles,plane,Aerobatic Aircraft (GLB),3.20,BabylonJS/Assets,CC0/Apache-2.0,Open GLB
+vehicles,frigate,Stealth Naval Frigate (GLB),14.00,playcanvas/engine,MIT,Open GLB
+vehicles,drone,Quadcopter Drone (GLB),0.90,playcanvas/engine,MIT,Open GLB
+vehicles,rover,Mars Curiosity Rover (GLB),2.20,playcanvas/engine,MIT,Open GLB
+weapons,rifle,Tactical Assault Rifle AR-1 (GLB),0.35,trebeljahr/quaternius-showcase,CC0,Open GLB
+weapons,smg,Submachine Gun SMG-1 (GLB),0.30,trebeljahr/quaternius-showcase,CC0,Open GLB
+weapons,shotgun,Combat Shotgun (GLB),0.30,trebeljahr/quaternius-showcase,CC0,Open GLB
+weapons,pistol,Tactical Pistol (GLB),0.22,trebeljahr/quaternius-showcase,CC0,Open GLB
+weapons,axe,Fire / Survival Axe (GLB),0.85,trebeljahr/quaternius-showcase,CC0,Open GLB
+weapons,katana,Katana Blade (GLB),1.00,trebeljahr/quaternius-showcase,CC0,Open GLB
+weapons,ak47,AK-47 Assault Rifle + Rigged Arms (GLB),0.40,StarKnightt/counter-strike-in-browser,Repo (No SPDX),Open GLB
+weapons,awp,AWP Sniper Rifle + Rigged Arms (GLB),0.45,StarKnightt/counter-strike-in-browser,Repo (No SPDX),Open GLB
+weapons,knife,Tactical Combat Knife + Rigged Arms (GLB),0.30,StarKnightt/counter-strike-in-browser,Repo (No SPDX),Open GLB
+environments,fpsMap,3D Tactical Arena Map (Draco GLB),12.00,playcanvas/engine,MIT,Open GLB
+environments,dust2Map,CS Dust2 Tactical A-Site Arena (GLB),14.00,StarKnightt/counter-strike-in-browser,Repo (No SPDX),Open GLB
+environments,bldgLarge1,Multi-Story City Building 1 (GLB),14.00,trebeljahr/quaternius-showcase,CC0,Open GLB
+environments,bldgLarge2,Multi-Story City Building 2 (GLB),14.00,trebeljahr/quaternius-showcase,CC0,Open GLB
+environments,bldgBig3,City Tower Block (GLB),16.00,trebeljahr/quaternius-showcase,CC0,Open GLB
+environments,street4Way,4-Way City Intersection (GLB),0.40,trebeljahr/quaternius-showcase,CC0,Open GLB
+environments,streetStraight,City Road Straight (GLB),0.40,trebeljahr/quaternius-showcase,CC0,Open GLB
+environments,pavilion,Concrete Pavilion Structure (Draco GLB),6.50,playcanvas/engine,MIT,Open GLB
+environments,house,Urban House (GLB),6.00,playcanvas/engine,MIT,Open GLB
+environments,tree,3D Street Tree (GLB),5.50,playcanvas/engine,MIT,Open GLB
+environments,island,Tropical Island World (GLB),18.00,playcanvas/engine,MIT,Open GLB
+environments,cave,Cave Environment (GLB),10.00,playcanvas/engine,MIT,Open GLB
+environments,sandTerrain,Dry Sand Desert Terrain (GLB),12.00,playcanvas/engine,MIT,Open GLB
+props,c4,C4 Explosive Pack (GLB),0.28,StarKnightt/counter-strike-in-browser,Repo (No SPDX),Open GLB
+props,medkit,First Aid Medkit (GLB),0.35,trebeljahr/quaternius-showcase,CC0,Open GLB
+props,propane,Explosive Propane Tank (GLB),0.75,trebeljahr/quaternius-showcase,CC0,Open GLB
+props,gasCan,Fuel Gas Can (GLB),0.45,trebeljahr/quaternius-showcase,CC0,Open GLB
+props,trashcan,Street Trashcan (GLB),0.90,trebeljahr/quaternius-showcase,CC0,Open GLB
+props,streetlight,Double Streetlight Pole (GLB),5.50,trebeljahr/quaternius-showcase,CC0,Open GLB
+props,trafficLight,Traffic Signal (GLB),5.00,trebeljahr/quaternius-showcase,CC0,Open GLB
+props,bench,Wooden Street Bench (GLB),0.90,playcanvas/engine,MIT,Open GLB
+props,statue,Classical Statue (GLB),3.50,playcanvas/engine,MIT,Open GLB
+creatures,dragon,Dragon Boss (GLB),4.50,playcanvas/engine,MIT,Open GLB
+creatures,fox,Animated Wildlife Fox (GLB),0.85,KhronosGroup/glTF-Sample-Assets,CC0/Apache-2.0,Open GLB
+skyboxes,helipad,Helipad Outdoor Skybox Env-Atlas,-,playcanvas/engine,MIT,Open PNG
+skyboxes,morning,Morning Golden Skybox Env-Atlas,-,playcanvas/engine,MIT,Open PNG
+skyboxes,mountain,Table Mountain Skybox Env-Atlas,-,playcanvas/engine,MIT,Open PNG
+skyboxes,showroom,Car Showroom Studio Env-Atlas,-,playcanvas/engine,MIT,Open PNG
+skyboxes,studio,Dark Arena Studio Env-Atlas,-,playcanvas/engine,MIT,Open PNG
